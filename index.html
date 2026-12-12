@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ironhouse Fitness · Gym Management</title>
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <section id="login-screen" class="login-screen">
+      <div class="login-art">
+        <div class="mark">
+          <span class="mark-badge">IH</span>
+          <span>Ironhouse Fitness</span>
+        </div>
+        <h1>Run the floor,<br />not the paperwork.</h1>
+        <p>Members, plans, payments, class timetables and the front-desk check-in counter — kept in one place and up to date.</p>
+        <ul class="art-list">
+          <li>Member register and contact details</li>
+          <li>Plans, renewals and expiry dates</li>
+          <li>Payments and monthly revenue</li>
+          <li>Check-ins, classes and trainers</li>
+        </ul>
+      </div>
+
+      <div class="login-panel">
+        <div class="login-card">
+          <div class="brand">
+            <span class="mark-badge small">IH</span>
+            <span>Ironhouse Fitness</span>
+          </div>
+
+          <h2>Staff sign in</h2>
+          <p class="muted small">Use the email and password given to you by the manager.</p>
+
+          <form id="login-form" class="stack">
+            <label>
+              <span>Email</span>
+              <input name="email" type="email" placeholder="you@ironhouse.fit" autocomplete="username" required />
+            </label>
+            <label>
+              <span>Password</span>
+              <input name="password" type="password" placeholder="••••••••" autocomplete="current-password" required />
+            </label>
+            <p class="form-error" hidden></p>
+            <button class="btn wide" type="submit">Sign in</button>
+          </form>
+
+          <p class="hint">
+            Demo — manager: <strong>grace@ironhouse.fit</strong> · reception: <strong>kevin@ironhouse.fit</strong> ·
+            password <strong>Password123</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div id="app" class="app" hidden>
+      <aside class="sidebar">
+        <div class="mark">
+          <span class="mark-badge small">IH</span>
+          <span>Ironhouse</span>
+        </div>
+        <nav class="nav">
+          <button data-view="dashboard" class="nav-item active">Dashboard</button>
+          <button data-view="members" class="nav-item">Members</button>
+          <button data-view="memberships" class="nav-item">Memberships</button>
+          <button data-view="payments" class="nav-item">Payments</button>
+          <button data-view="checkins" class="nav-item">Check-ins</button>
+          <button data-view="classes" class="nav-item">Classes</button>
+          <button data-view="trainers" class="nav-item">Trainers</button>
+          <button data-view="staff" class="nav-item">Staff</button>
+        </nav>
+        <button id="logout" class="btn ghost wide sidebar-out">Sign out</button>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <h1 id="view-title">Dashboard</h1>
+            <p id="view-sub" class="muted small"></p>
+          </div>
+          <div class="who">
+            <span id="who-name"></span>
+            <span id="who-meta" class="muted small"></span>
+          </div>
+        </header>
+        <div id="view" class="view"></div>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
